@@ -1,0 +1,8 @@
+target/
+store/
+.cpcache/
+.lein-failures
+.lein-repl-history
+.nrepl-port
+.DS_Store
+
