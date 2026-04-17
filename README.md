@@ -3,6 +3,18 @@
 This repository is a dedicated Jepsen test suite for self-hosted Convex
 clusters.
 
+## Repository Location
+
+This repository intentionally lives separately from the Convex horizontal
+scaling backend fork.
+
+- GitHub: `https://github.com/MartinKalema/convex-jepsen-tests`
+- Local working copy: `/Users/martin/Desktop/convex-jepsen-tests`
+- Related backend repository: `/Users/martin/Desktop/convex-horizontal-scaling`
+
+The separation keeps the formal Jepsen harness independent from the backend
+fork's Docker scripts and integration tests.
+
 It follows the same high-level structure used by Jepsen's public system suites:
 
 - `project.clj`
@@ -19,7 +31,7 @@ cluster automation and API client.
 
 Right now it provides:
 
-- a standalone Git repository on `dev`
+- a standalone Git repository on `main`
 - a Jepsen-style CLI entrypoint
 - a placeholder Convex DB adapter namespace
 - a placeholder Convex client namespace
@@ -56,4 +68,3 @@ Later, once the client is wired:
 ```bash
 lein run test --workload register
 ```
-

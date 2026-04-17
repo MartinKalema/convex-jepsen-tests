@@ -1,5 +1,14 @@
 # Convex Jepsen Suite Plan
 
+This plan belongs to the dedicated Convex Jepsen repository:
+
+- GitHub: `https://github.com/MartinKalema/convex-jepsen-tests`
+- Local working copy: `/Users/martin/Desktop/convex-jepsen-tests`
+
+The related backend implementation fork remains separate at:
+
+- Local working copy: `/Users/martin/Desktop/convex-horizontal-scaling`
+
 ## What Jepsen's public suites consistently do
 
 Across the Jepsen framework, `jepsen-io/postgres`, and `jepsen-io/nats`, the
@@ -299,4 +308,3 @@ So the Jepsen suite should complement, not replace, the existing shell suite.
 8. run a no-op Jepsen test
 9. run a register test with no faults
 10. add kill and partition nemeses
-
